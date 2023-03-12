@@ -1,0 +1,17 @@
+A `docker-compose` configuration file is included to simplify the build & deployment of the image.
+
+# Build - No Cache
+
+This is only necessary when completely rebuilding the image to make sure all parts of the `php-7-2-fpm` ***container/service*** are rebuilt for the image.
+
+```bash
+sudo docker-compose build --no-cache php-7-2-fpm
+```
+
+# Build & Up
+
+This will try to use a local version or rebuild the image with current context.
+
+```bash
+sudo docker-compose up --build -d
+```
