@@ -7,8 +7,8 @@ sudo docker run \
     -d \
     --network host \
     -v "$(pwd)"/public_html:/var/www/html \
-    --name php-7-2-fpm \
-    php-7-2-fpm
+    --name php-7-2-fpm-web-server \
+    php-7-2-fpm-web-server
 ```
 
 # Bridge Network
@@ -21,19 +21,19 @@ sudo docker run \
     --network bridge \
     -p 8080:80/tcp \
     -v "$(pwd)"/public_html:/var/www/html \
-    --name php-7-2-fpm \
-    php-7-2-fpm
+    --name php-7-2-fpm-web-server \
+    php-7-2-fpm-web-server
 ```
 # Notes
 
 - Using `-v "$(pwd)"/public_html:/var/www/html`
 
-    To ***Volume Mount*** the folder `public_html` from the current folder to `/var/www/html` on the ***running*** container. It is where ***Apache*** serves the content from & allows for *realtime* change updates.
+    To ***Volume Mount*** the folder `public_html` from the current folder to `/var/www/html` on the ***running*** container. It is where ***Nginx*** serves the content from & allows for *realtime* change updates.
 
 - Using `-p 8080:80/tcp` 
 
     To map port **8080** on the ***Host*** machine to port **80** on the ***Container*** using the ***bridge network***.
 
-- Using `--name php-7-2-fpm`
+- Using `--name php-7-2-fpm-web-server`
 
     To name the ***Container*** being created.
