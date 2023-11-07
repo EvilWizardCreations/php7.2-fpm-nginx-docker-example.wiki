@@ -4,7 +4,7 @@ Build the ***Docker Image*** without using ***cached*** versions of previous ima
 ```bash
 sudo docker build \
     -f php-7-2-fpm.Dockerfile \
-    --target php-7-2-build \
+    --target build-php-7-2-fpm \
     --build-arg APP_ENV=local \
     --build-arg NPM_VERSION=7.24.2 \
     --no-cache \
@@ -18,7 +18,7 @@ sudo docker build \
 
     To specify the *filename* to ***build*** otherwise it is expected to be named `Dockerfile`.
 
-- Using `--target php-7-2-build`
+- Using `--target build-php-7-2-fpm`
 
     To select the ***build target stage*** from the *Dockerfile*, used mostly in ***Multi Stage*** image builds.
     
