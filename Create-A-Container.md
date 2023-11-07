@@ -7,8 +7,8 @@ sudo docker run \
     -d \
     --network host \
     -v "$(pwd)"/public_html:/var/www/html \
-    --name php-7-2-fpm-web-server \
-    php-7-2-fpm-web-server
+    --name php-7-2-fpm \
+    php-7-2-fpm:latest
 ```
 
 # Bridge Network
@@ -21,8 +21,8 @@ sudo docker run \
     --network bridge \
     -p 8080:80/tcp \
     -v "$(pwd)"/public_html:/var/www/html \
-    --name php-7-2-fpm-web-server \
-    php-7-2-fpm-web-server
+    --name php-7-2-fpm \
+    php-7-2-fpm:latest
 ```
 # Notes
 
@@ -34,6 +34,6 @@ sudo docker run \
 
     To map port **8080** on the ***Host*** machine to port **80** on the ***Container*** using the ***bridge network***.
 
-- Using `--name php-7-2-fpm-web-server`
+- Using `--name php-7-2-fpm`
 
     To name the ***Container*** being created.
