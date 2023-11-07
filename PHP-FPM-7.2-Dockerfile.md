@@ -1,6 +1,6 @@
 A base PHP-FPM 7.2 image for demonstrating legacy projects available at [EWC Docker Hub](https://hub.docker.com/r/ewc2020/web).
 
-Use `docker pull ewc2020/web:php-7.2-fpm` to get a copy of the image.
+Use `docker pull ewc2020/web:php-7.2-fpm-latest` to get a copy of the image.
 
 An old version of ***PHP*** that some codebase sites still require to emulate a ***production*** environment to run in.
 
